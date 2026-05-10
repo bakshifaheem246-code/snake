@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+  >
+
+  <title>Snake Game</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- TOP INFO -->
+
+    <div class="top">
+
+      <div class="card">
+        <p>SCORE</p>
+        <h2 id="score">0</h2>
+      </div>
+
+      <div class="card">
+        <p>LEVEL</p>
+        <h2 id="level">1</h2>
+      </div>
+
+      <div class="card">
+        <p>BEST</p>
+        <h2 id="best">0</h2>
+      </div>
+
+    </div>
+
+    <!-- GAME BOARD -->
+
+    <canvas id="game"></canvas>
+
+    <!-- START SCREEN -->
+
+    <div class="overlay" id="startScreen">
+
+      <h1>🐍 SNAKE GAME</h1>
+
+      <p>
+        Eat food • Increase levels • Beat high score
+      </p>
+
+      <button id="startBtn">
+        START GAME
+      </button>
+
+    </div>
+
+    <!-- GAME OVER -->
+
+    <div class="overlay hidden" id="gameOver">
+
+      <h1>GAME OVER</h1>
+
+      <h2 id="finalScore">
+        Score : 0
+      </h2>
+
+      <button id="restartBtn">
+        PLAY AGAIN
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- CONTROLS -->
+
+  <div class="controls">
+
+    <button id="up">▲</button>
+
+    <div class="middle">
+
+      <button id="left">◀</button>
+
+      <button id="down">▼</button>
+
+      <button id="right">▶</button>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

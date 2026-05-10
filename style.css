@@ -1,0 +1,140 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  -webkit-tap-highlight-color:transparent;
+}
+
+body{
+  background:#050816;
+  font-family:Arial, Helvetica, sans-serif;
+  overflow:hidden;
+  touch-action:none;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  height:100vh;
+  color:white;
+}
+
+.container{
+  width:100%;
+  max-width:500px;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:10px;
+  position:relative;
+}
+
+.top{
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  margin-top:5px;
+  margin-bottom:10px;
+}
+
+.card{
+  width:31%;
+  background:#0f172a;
+  border:2px solid #00ffb3;
+  border-radius:15px;
+  padding:10px;
+  text-align:center;
+  box-shadow:0 0 20px #00ffb344;
+}
+
+.card p{
+  color:#00ffb3;
+  font-size:13px;
+}
+
+.card h2{
+  margin-top:5px;
+}
+
+canvas{
+  width:100%;
+  background:#0b1220;
+  border:3px solid #00ffb3;
+  border-radius:20px;
+  box-shadow:0 0 25px #00ffb355;
+}
+
+.controls{
+  position:fixed;
+  bottom:15px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  z-index:100;
+}
+
+.middle{
+  display:flex;
+}
+
+.controls button{
+  width:80px;
+  height:80px;
+  margin:6px;
+  border:none;
+  border-radius:50%;
+  background:#101827;
+  color:#00ffb3;
+  font-size:30px;
+  box-shadow:0 0 20px #00ffb355;
+}
+
+.controls button:active{
+  transform:scale(0.90);
+}
+
+.overlay{
+  position:absolute;
+  inset:0;
+  background:#000000dd;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  z-index:200;
+  padding:20px;
+}
+
+.overlay h1{
+  font-size:48px;
+  margin-bottom:20px;
+  color:#00ffb3;
+  text-shadow:0 0 25px #00ffb3;
+}
+
+.overlay p{
+  color:#ddd;
+  margin-bottom:40px;
+  font-size:18px;
+}
+
+.overlay button{
+  width:260px;
+  height:75px;
+  border:none;
+  border-radius:20px;
+  background:#00ffb3;
+  color:black;
+  font-size:26px;
+  font-weight:bold;
+  box-shadow:0 0 30px #00ffb3;
+}
+
+.overlay button:active{
+  transform:scale(0.96);
+}
+
+.hidden{
+  display:none;
+}
